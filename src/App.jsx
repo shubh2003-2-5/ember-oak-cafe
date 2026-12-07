@@ -261,7 +261,6 @@ function App() {
           onClick={() => setCartOpen(true)}
           aria-label={`Open cart with ${orderCount} items`}
         >
-          <span>♧</span>
           CART
           <span className="cart-trigger-count">{orderCount}</span>
         </button>
@@ -1397,10 +1396,7 @@ function App() {
       {/* MOBILE QUICK ACTIONS */}
 
       <div className="mobile-quick-actions">
-        <a href="#menu">
-          <span>☕</span>
-          Menu
-        </a>
+        <a href="#menu">Menu</a>
 
         <a
           href="https://www.google.com/maps/search/?api=1&query=Austin+Texas"
@@ -1411,10 +1407,7 @@ function App() {
           Directions
         </a>
 
-        <a href="#visit">
-          <span>⌖</span>
-          Visit Us
-        </a>
+        <a href="#visit">Visit Us</a>
       </div>
     </div>
   );

@@ -111,6 +111,10 @@ section {
   gap: 36px;
 }
 
+/* Hide mobile-only actions on desktop */
+.mobile-nav-actions {
+  display: none;
+}
 .nav-links a {
   font-size: 12px;
   color: var(--text);
@@ -1188,6 +1192,12 @@ section {
   }
 
   .nav-button {
+    display: none;
+  }
+
+  /* Keep mobile header clean */
+  .cart-trigger,
+  .orders-trigger {
     display: none;
   }
 
@@ -3706,5 +3716,18 @@ body {
   .mobile-nav-actions button:hover {
     background: #bd8758;
     color: #171611;
+  }
+}
+/* FINAL MOBILE NAVBAR FIX */
+@media (max-width: 768px) {
+  .navbar > .cart-trigger,
+  .navbar > .orders-trigger {
+    display: none !important;
+  }
+
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
   }
 }
