@@ -217,12 +217,43 @@ function App() {
           </a>
 
           <a href="#visit" className="mobile-nav-cta" onClick={closeMenu}>
-            FIND OUR CAFE ↗
+            FIND OUR CAFE
           </a>
+          <div className="mobile-nav-actions">
+            <button
+              type="button"
+              onClick={() => {
+                setCartOpen(true);
+                closeMenu();
+              }}
+            >
+              CART ({orderCount})
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setOrdersOpen(true);
+                closeMenu();
+              }}
+            >
+              MY ORDERS ({orderHistory.length})
+            </button>
+
+            <button
+              type="button"
+              onClick={() => {
+                setAdminOpen(true);
+                closeMenu();
+              }}
+            >
+              ADMIN PANEL
+            </button>
+          </div>
         </div>
 
         <a href="#visit" className="nav-button">
-          FIND US <span>↗</span>
+          FIND US <span></span>
         </a>
         <button
           type="button"
@@ -271,7 +302,7 @@ function App() {
 
             <div className="hero-buttons">
               <a href="#menu" className="primary-button">
-                EXPLORE OUR MENU ↗
+                EXPLORE OUR MENU
               </a>
 
               <a href="#story" className="text-button">
@@ -316,7 +347,7 @@ function App() {
           </p>
 
           <a href="#visit" className="dark-text-button">
-            COME MEET US ↗
+            COME MEET US
           </a>
         </section>
 
@@ -527,7 +558,7 @@ function App() {
                   Every cup is prepared fresh. Take a moment, enjoy the aroma
                   and stay awhile.
                 </p>
-                <a href="#visit">COME VISIT US ↗</a>
+                <a href="#visit">COME VISIT US </a>
               </div>
             </aside>
           </div>
@@ -623,7 +654,7 @@ function App() {
               rel="noreferrer"
               className="primary-button"
             >
-              GET DIRECTIONS ↗
+              GET DIRECTIONS
             </a>
           </div>
 
@@ -696,7 +727,7 @@ function App() {
                     className="product-modal-add"
                     onClick={() => changeQuantity(selectedItem.id, 1)}
                   >
-                    ADD TO ORDER ↗
+                    ADD TO ORDER
                   </button>
                 ) : (
                   <div className="product-cart-controls">
@@ -760,7 +791,7 @@ function App() {
                       setCheckoutOpen(true);
                     }}
                   >
-                    PROCEED TO CHECKOUT ↗
+                    PROCEED TO CHECKOUT
                   </button>
                 )}
 
@@ -815,7 +846,7 @@ function App() {
                     });
                   }}
                 >
-                  EXPLORE MENU ↗
+                  EXPLORE MENU
                 </button>
               </div>
             ) : (
@@ -888,7 +919,7 @@ function App() {
                       setCheckoutOpen(true);
                     }}
                   >
-                    CONTINUE TO CHECKOUT ↗
+                    CONTINUE TO CHECKOUT
                   </button>
 
                   <button
@@ -1074,7 +1105,7 @@ function App() {
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
             >
-              BACK TO HOME ↗
+              BACK TO HOME
             </button>
           </div>
         </div>
@@ -1376,7 +1407,7 @@ function App() {
           target="_blank"
           rel="noreferrer"
         >
-          <span>↗</span>
+          <span></span>
           Directions
         </a>
 
